@@ -1,0 +1,23 @@
+{
+  "name": "project-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "cypress": "^13.8.1",
+    "cypress-mailslurp": "^1.10.0",
+    "faker": "^6.6.6",
+    "otplib": "^12.0.1",
+    "speakeasy": "^2.0.0"
+  },
+  "devDependencies": {
+    "cypress-clipboard": "^1.0.3"
+  }
+}
